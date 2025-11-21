@@ -1,0 +1,256 @@
+.Navbar{
+        list-style-type: none;
+        margin: 0;
+        margin-top: 40px;
+        padding-right: 20px;
+        width: 100%;
+        height: 20px;
+        display: flex;
+        overflow: hidden;
+
+    }
+    .Navbar ul li {
+        margin: 10px;
+        justify-content: flex-end;
+        font-size: 20px;
+        text-decoration: none;
+       cursor:pointer;
+       
+    }
+   header {
+        display: flex;
+        justify-content: space-between;
+        border-radius: 15px;
+        background-color: cornsilk
+        /* color: black;
+        padding: 14px 16px;
+        text-decoration: none; */
+    }
+    .Navbar li a {
+        margin: 10px;
+        justify-content: flex-end;
+        font-size: 20px;
+        text-decoration:none ;
+        cursor:pointer;
+    }
+     .Navbar li a:hover {
+    background-color:rgb(107, 69, 12);
+    border-radius: 10px;
+    color:whitesmoke;
+    padding: 16px;
+    margin: 0;
+     }
+
+     .hero-section{
+        background-color: antiquewhite;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 20px;
+        display: grid;
+        grid-template-columns: auto auto;
+        /* background: url(images/wedding\ cake.jpg); */
+     }
+     .button{
+        text-align: center;
+        background-color: bisque;
+     }
+     .our-story{
+        background-color: rgb(241, 217, 185);
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 20px;
+        display: grid;
+        grid-template-columns: auto;
+     }
+     .content-section{
+        background-color: rgb(223, 194, 157);
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 20px;
+        display: grid;
+        grid-template-columns: auto auto auto ;
+     }
+         .footer{
+            background-color: rgb(240, 207, 165);
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 20px;
+        display: grid;
+        grid-template-columns: auto;
+     }
+      .hero-redo{
+         display: grid;
+         grid-template-columns: auto;
+         background-color: blanchedalmond;
+         text-align: center;
+         font-size: large;
+         padding: 2em;
+      }
+     .bakery-values{
+     display: grid;
+     grid-template-columns: auto auto auto;
+     background-color: blanchedalmond;
+     text-align: center;
+     padding: 2em;
+     }
+   .bakery-value-one{
+      background-color: blanchedalmond;
+      padding: 10px;
+      border: 2px solid  rgb(48, 8, 8);
+      box-shadow: rgb(48, 6, 6);
+      border-radius: 20px;
+      padding: 2em;
+   }
+     .bakery-value-two{
+      background-color: blanchedalmond;
+      padding: 10px;
+      border: 2px solid  rgb(48, 8, 8);
+      box-shadow: rgb(48, 6, 6);
+      border-radius: 20px;
+      padding: 2em;
+   }
+     .bakery-value-three{
+      background-color: blanchedalmond;
+      padding: 10px;
+      border: 2px solid  rgb(48, 8, 8);
+      box-shadow: rgb(48, 6, 6);
+      border-radius: 20px;
+      padding:2em;
+   }
+   .products{
+     display: grid;
+     grid-template-columns: auto auto auto auto;
+     background-color: blanchedalmond;
+     text-align: center;
+   }
+   img{
+      border-radius: 10px;
+      height: 20;
+      width: 20;
+   }
+     
+     .product-one{
+      background-color: blanchedalmond;
+      padding: 10px;
+      border: 2px solid  rgb(48, 8, 8);
+      box-shadow: rgb(48, 6, 6);
+      border-radius: 20px;
+   }
+     
+     .product-two{
+      background-color: blanchedalmond;
+      padding: 10px;
+      border: 2px solid  rgb(48, 8, 8);
+      box-shadow: rgb(48, 6, 6);
+      border-radius: 20px;
+   }
+     
+     .product-three{
+      background-color: blanchedalmond;
+      padding: 10px;
+      border: 2px solid  rgb(48, 8, 8);
+      box-shadow: rgb(48, 6, 6);
+      border-radius: 20px;
+   } 
+    .product-four{
+      background-color: blanchedalmond;
+      padding: 10px;
+      border: 2px solid  rgb(48, 8, 8);
+      box-shadow: rgb(48, 6, 6);
+      border-radius: 20px;
+   }
+   .contact-hero{
+      background-color: blanchedalmond;
+      height: 50vh;
+      display: grid;
+      place-items: center;
+      color: black;
+   }
+   .contact-content{
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2em;
+      padding: 2em;
+   }
+   .contact-info{
+     align-self: center;
+   }
+   .contact-info h3 {
+     margin-top: 0;
+   }
+   .contact-form{
+  align-self: center;
+   }
+   .contact-form h3 {
+       margin-top: 0;
+   }
+   label{
+      display: block;
+      margin-bottom: 10px;
+   }
+   input[type="text"],
+   input[type="email"], textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+   }
+   input[type="submit"] {
+      background-color: blanchedalmond;
+      color: black;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+   }
+   input[type="submit"] :hover{
+      background-color: rgb(97, 77, 53);
+   }
+    .services-hero{
+      background-color: blanchedalmond;
+      height: 50vh;
+      display: grid;
+      place-items: center;
+      color: black;
+    }.services-content{
+      padding: 2em;
+    }
+    .cakes{
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2em;
+    }
+    .cake-grid{
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 2em
+    }
+    .cake{
+      background-color: blanchedalmond;
+      padding: 1em;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgb(223, 194, 157);
+    }
+    /* .cake img{
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px 10px 0 0;
+    } */
+    .cake h3{
+      margin-top: 10px;
+    }
+     
+
+
+     
+
+     
+     
+     
+
+     
+    
+
+  
